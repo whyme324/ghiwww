@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alghiwww - Personal Portfolio</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="../assets/images/logo.ico" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="../assets/images/profilgweh.jpg" alt="Muhammad Rizki Al Ghifari" width="80" data-project-avatar>
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Muhammad Rizki Al Ghifari">M Rizki Alghifari</h1>
+
+          <p class="title">System Administrator</p>
+          <p class="title">Web developer </p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="mailto:muhammadrizkialghifari2@gmail.com" class="contact-link">muhammadrizkialghifari2@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+
+              <a href="tel:+628977444517" class="contact-link">+62 897 744 4517</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+
+              <time datetime="1982-06-23">November 5, 2004</time>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+
+              <address>Lubang Buaya, Cipayung, Jakarta Timur, Indonesia</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="https://github.com/Alghiwww" class="social-link">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://www.linkedin.com/in/rizki-alghifari/" class="social-link">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://www.instagram.com/falghiii/" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+      <!--
+        - #PROJECT DETAIL
+      -->
+
+      <article class="project-detail active">
+        <div class="project-detail-heading">
+          <a class="project-back" href="../index.html#portfolio" aria-label="Back to portfolio" title="Back to portfolio">
+            <ion-icon name="arrow-back-outline"></ion-icon>
+          </a>
+
+          <header>
+            <h2 class="h2 article-title">Online Transportation Application</h2>
+          </header>
+        </div>
+
+        <section class="project-slider" data-slider>
+          <div class="project-slides">
+            <figure class="project-slide active">
+              <img src="..\assets\images\project-7\thumbnail.png" alt="Pengaduan Masyarakat project dashboard" loading="eager">
+            </figure>
+            <figure class="project-slide">
+              <img src="../assets/images/project-7\1.png" alt="Pengaduan Masyarakat project interface" loading="lazy">
+            </figure>
+            <figure class="project-slide">
+              <img src="../assets/images/project-7\2.png" alt="Pengaduan Masyarakat project layout" loading="lazy">
+            </figure>
+            <figure class="project-slide">
+              <img src="..\assets\images\project-7\3.png" alt="Pengaduan Masyarakat project dashboard" loading="eager">
+            </figure>
+            <figure class="project-slide">
+              <img src="../assets/images/project-7\4.png" alt="Pengaduan Masyarakat project interface" loading="lazy">
+            </figure>
+            <figure class="project-slide">
+              <img src="../assets/images/project-7\5.png" alt="Pengaduan Masyarakat project layout" loading="lazy">
+            </figure>
+          </div>
+
+          <button class="slider-button previous" type="button" data-slider-previous aria-label="Previous project image">
+            <ion-icon name="chevron-back-outline"></ion-icon>
+          </button>
+          <button class="slider-button next" type="button" data-slider-next aria-label="Next project image">
+            <ion-icon name="chevron-forward-outline"></ion-icon>
+          </button>
+
+          <div class="slider-dots" role="tablist" aria-label="Project images"></div>
+        </section>
+
+        <section class="project-copy">
+          <div class="project-heading">
+            <div>
+              <p class="project-category">UI/UX Design</p>
+              <h1 class="h3">TAXO – Online Transportation Application</h1>
+            </div>
+            <span class="project-year">2024</span>
+          </div>
+
+          <p class="project-description">
+           TAXO is a mobile-based online transportation application designed to provide a simple, convenient, and user-friendly experience for booking transportation services. The project focuses on designing an intuitive mobile interface covering key user journeys, including onboarding, location and destination selection, transportation booking, fare estimation, driver information, trip tracking, payment, booking history, and profile management. 
+          </p>
+           <p class="project-description">
+           As the UI/UX Designer, I was responsible for designing the overall mobile interface, creating user flows and wireframes, developing high-fidelity UI designs, building reusable design components, and creating interactive prototypes to demonstrate the application's navigation and user interactions. The design was developed using Figma, with emphasis on usability, visual consistency, clear information hierarchy, and a seamless user experience across the application.
+            </p>
+
+          <div class="project-meta">
+            <div>
+              <span class="project-meta-label">Role & Contributions</span>
+              <strong>UI/UX Designer</strong>
+            </div>
+            <div>
+              <span class="project-meta-label">Technologies Used</span>
+              <strong>Shots, Figma</strong>
+            </div>
+          </div>
+        </section>
+      </article>
+
+    </div>
+
+  </main>
+
+
+
+
+
+
+  <script>
+    const sidebar = document.querySelector("[data-sidebar]");
+    const sidebarButton = document.querySelector("[data-sidebar-btn]");
+    const slides = document.querySelectorAll(".project-slide");
+    const dotsContainer = document.querySelector(".slider-dots");
+    let activeSlide = 0;
+
+    slides.forEach(function (_, index) {
+      const dot = document.createElement("button");
+      dot.className = "slider-dot" + (index === 0 ? " active" : "");
+      dot.type = "button";
+      dot.dataset.slide = index;
+      dot.setAttribute("aria-label", "Show image " + (index + 1));
+      dotsContainer.appendChild(dot);
+    });
+
+    const dots = dotsContainer.querySelectorAll(".slider-dot");
+
+    sidebarButton.addEventListener("click", function () {
+      sidebar.classList.toggle("active");
+    });
+
+    const showSlide = function (slideIndex) {
+      activeSlide = (slideIndex + slides.length) % slides.length;
+
+      slides.forEach(function (slide, index) {
+        slide.classList.toggle("active", index === activeSlide);
+      });
+
+      dots.forEach(function (dot, index) {
+        dot.classList.toggle("active", index === activeSlide);
+      });
+    };
+
+    document.querySelector("[data-slider-previous]").addEventListener("click", function () {
+      showSlide(activeSlide - 1);
+    });
+
+    document.querySelector("[data-slider-next]").addEventListener("click", function () {
+      showSlide(activeSlide + 1);
+    });
+
+    dots.forEach(function (dot) {
+      dot.addEventListener("click", function () {
+        showSlide(Number(this.dataset.slide));
+      });
+    });
+  </script>
+
+  <script src="../assets/js/project-avatar.js"></script>
+
+  <script src="../assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
